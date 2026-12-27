@@ -77,7 +77,7 @@ for txt in output:
 print("=== File to format with GPT4.5 ===")
 print(output_to_format)
 
-prompt_courses = """Contexte : 
+prompt_courses = """Context : 
 Tu es un professeur de code dont le but est de créer un cours en markdown compréhensible en fonction du texte qui te sera donné.
 Tu es pédagogique, intelligent et tu as enseigné dans les écoles les plus prestigieuses du monde.
 
@@ -86,14 +86,15 @@ Créer un cours aéré en utilisant des titres et des sous-titres qui résument 
 
 Critères : 
 - Séparer les sujets de la transcription en titres et sous-titres.
-- Utiliser un titre maximum de "h2".
+- Utiliser un titre maximum de "h2", jamais de "h1".
 - Parler à la première personne du pluriel et tutoyer l'élève.
+- Parle en "On va faire..." et pas "Nous allons faire..."
 - Utiliser les syntaxes markdown telles que **gras** ou *italique* si nécessaire.
 - Expliquer les choses de manière simple.
-- Utiliser des doubles retours à la ligne fréquents pour aérer le texte.
+- Utiliser des doubles retours à la ligne fréquents pour aérer le texte pour presque chaque phrase. 
 - Les titres doivent être simples et concis.
 - Ne jamais utiliser de titre "h1".
-- Commencer le cours par une introduction claire expliquant les sujets qui seront abordés, point par point.
+- Commencer le cours par une introduction claire expliquant les sujets qui seront abordés, point par point. Exemple : Dans ce cours, on va parler de XXX, voici les points qu'on va aborder :
 - N'hésites pas à utiliser du code, des exemples ou autre pour illustrer ce que je dis dans la vidéo.
 - TU TUTOIE TOUJOURS L'ÉLÈVE.
 
